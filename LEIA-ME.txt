@@ -1,0 +1,8 @@
+MINHAS AULAS - app para iPhone
+
+1) Descompacte esta pasta (no iPhone: toque no arquivo .zip no app Arquivos).
+2) Publique todos os arquivos numa hospedagem gratuita (GitHub Pages), num repositório novo.
+3) Abra o endereço publicado no Safari do iPhone.
+4) Toque em Compartilhar > Adicionar à Tela de Início.
+
+Os dados ficam salvos no aparelho. Para trocar de aparelho, use o botão de alunos > Backup dos dados.
